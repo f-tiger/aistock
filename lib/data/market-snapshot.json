@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "source": "Yahoo Finance",
   "quotes": {
     "AAPL": {
@@ -12,12 +12,12 @@
       "currency": "USD"
     },
     "AMD": {
-      "price": 490.49,
-      "changePct": 7.15,
+      "price": 490.43,
+      "changePct": 7.14,
       "high52": 649.42,
       "low52": 190.95,
-      "offHighPct": -24.47,
-      "fromLowPct": 156.87,
+      "offHighPct": -24.48,
+      "fromLowPct": 156.84,
       "currency": "USD"
     },
     "AMZN": {
@@ -112,7 +112,7 @@
     },
     "SNDK": {
       "price": 101.12,
-      "changePct": 7.12,
+      "changePct": 12.27,
       "high52": 291.88,
       "low52": 25.23,
       "offHighPct": -65.36,
@@ -147,12 +147,12 @@
       "currency": "USD"
     },
     "TSM": {
-      "price": 375.74,
-      "changePct": 1.38,
+      "price": 376.05,
+      "changePct": 1.47,
       "high52": 485.8,
       "low52": 276.96,
-      "offHighPct": -22.66,
-      "fromLowPct": 35.67,
+      "offHighPct": -22.59,
+      "fromLowPct": 35.78,
       "currency": "USD"
     }
   }
