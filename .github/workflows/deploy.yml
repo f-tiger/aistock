@@ -97,7 +97,7 @@ jobs:
             echo "DNS record already present ($n)"
           fi
           echo "== probe (first cert issuance can take minutes; non-blocking) =="
-          code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 20 "https://compass.agiscorecard.com/" || echo 000)
+          code=$(curl -s -A "FleetAnalyticsProbe/1.0" -o /dev/null -w "%{http_code}" --max-time 20 "https://compass.agiscorecard.com/" || echo 000)
           echo "compass.agiscorecard.com HTTP $code"
 
       - name: Ping IndexNow (fast search indexing)
@@ -117,7 +117,7 @@ jobs:
             for i in $(seq 1 10); do
               # -L 是必须的:next.config.mjs 开了 trailingSlash,/zh/track-record 会 308
               # 到 /zh/track-record/。第一版漏了它,于是在一个完全健康的站点上红了 15 分钟。
-              body=$(curl -sSL --max-time 15 "https://compass.agiscorecard.com$path" || true)
+              body=$(curl -sSL -A "FleetAnalyticsProbe/1.0" --max-time 15 "https://compass.agiscorecard.com$path" || true)
               case "$path" in
                 */track-record) needle="Druckenmiller\|德鲁肯米勒" ;;
                 # bot 靠这份 JSON 判断「新 13F 落地了没有」——它掉了,绑定的承诺就断了

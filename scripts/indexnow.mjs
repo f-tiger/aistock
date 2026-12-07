@@ -21,7 +21,7 @@ if (urls.length === 0) {
 let keyOk = false;
 for (let attempt = 1; attempt <= 3; attempt++) {
   try {
-    const res = await fetch(KEY_URL, { cache: 'no-store' });
+    const res = await fetch(KEY_URL, { cache: 'no-store', headers: { 'user-agent': 'FleetAnalyticsProbe/1.0' } });
     const body = (await res.text()).trim();
     keyOk = res.status === 200 && body === KEY;
     console.log(`Key check (attempt ${attempt}): ${KEY_URL} → HTTP ${res.status}, match=${keyOk}`);

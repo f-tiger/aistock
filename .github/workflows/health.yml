@@ -1,9 +1,6 @@
 name: Weekly health check
 
 on:
-  schedule:
-    # Mondays 22:13 UTC (~周二 06:13 北京时间)
-    - cron: '13 22 * * 1'
   workflow_dispatch:
 
 permissions:
