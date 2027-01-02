@@ -1,10 +1,10 @@
 {
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "source": "Yahoo Finance",
   "quotes": {
     "AAPL": {
       "price": 337.33,
-      "changePct": -1.77,
+      "changePct": -0.78,
       "high52": 358.54,
       "low52": 246.63,
       "offHighPct": -5.92,
@@ -13,7 +13,7 @@
     },
     "AMD": {
       "price": 466.37,
-      "changePct": -2.22,
+      "changePct": -1.41,
       "high52": 649.42,
       "low52": 190.95,
       "offHighPct": -28.19,
@@ -22,7 +22,7 @@
     },
     "AMZN": {
       "price": 270.02,
-      "changePct": -1.45,
+      "changePct": -0.67,
       "high52": 284.02,
       "low52": 198.79,
       "offHighPct": -4.93,
@@ -31,7 +31,7 @@
     },
     "AVGO": {
       "price": 386.85,
-      "changePct": -2.8,
+      "changePct": -1.74,
       "high52": 481.57,
       "low52": 291.53,
       "offHighPct": -19.67,
@@ -40,7 +40,7 @@
     },
     "BAC": {
       "price": 46.49,
-      "changePct": -1.48,
+      "changePct": -0.45,
       "high52": 64.81,
       "low52": 44.21,
       "offHighPct": -28.27,
@@ -49,7 +49,7 @@
     },
     "GOOGL": {
       "price": 281.25,
-      "changePct": -1.51,
+      "changePct": -0.28,
       "high52": 402.62,
       "low52": 262.57,
       "offHighPct": -30.15,
@@ -58,7 +58,7 @@
     },
     "LRCX": {
       "price": 172.29,
-      "changePct": -4.93,
+      "changePct": -2.02,
       "high52": 433.33,
       "low52": 171.27,
       "offHighPct": -60.24,
@@ -67,7 +67,7 @@
     },
     "META": {
       "price": 703.13,
-      "changePct": -2.62,
+      "changePct": -0.29,
       "high52": 777.59,
       "low52": 525.72,
       "offHighPct": -9.58,
@@ -76,7 +76,7 @@
     },
     "MSFT": {
       "price": 457.31,
-      "changePct": -0.98,
+      "changePct": -1.05,
       "high52": 555.8,
       "low52": 352.83,
       "offHighPct": -17.72,
@@ -85,7 +85,7 @@
     },
     "MU": {
       "price": 680.03,
-      "changePct": -4.54,
+      "changePct": -2.61,
       "high52": 1213.56,
       "low52": 312.15,
       "offHighPct": -43.96,
@@ -94,7 +94,7 @@
     },
     "NVDA": {
       "price": 134.85,
-      "changePct": -3.75,
+      "changePct": -1.33,
       "high52": 239.24,
       "low52": 119.22,
       "offHighPct": -43.63,
@@ -103,7 +103,7 @@
     },
     "PLTR": {
       "price": 210.54,
-      "changePct": 0.96,
+      "changePct": -1.12,
       "high52": 212.92,
       "low52": 107.27,
       "offHighPct": -1.12,
@@ -112,7 +112,7 @@
     },
     "SNDK": {
       "price": 83.77,
-      "changePct": -3.18,
+      "changePct": -2.08,
       "high52": 291.88,
       "low52": 34.26,
       "offHighPct": -71.3,
@@ -121,7 +121,7 @@
     },
     "STX": {
       "price": 599.93,
-      "changePct": -0.47,
+      "changePct": -1.1,
       "high52": 1094.04,
       "low52": 284.47,
       "offHighPct": -45.16,
@@ -130,7 +130,7 @@
     },
     "TEM": {
       "price": 64.15,
-      "changePct": -1.06,
+      "changePct": -0.93,
       "high52": 85.08,
       "low52": 41.55,
       "offHighPct": -24.6,
@@ -139,7 +139,7 @@
     },
     "TSLA": {
       "price": 389.99,
-      "changePct": 1.5,
+      "changePct": 0.63,
       "high52": 451.67,
       "low52": 298.32,
       "offHighPct": -13.66,
@@ -148,7 +148,7 @@
     },
     "TSM": {
       "price": 339.09,
-      "changePct": -1.02,
+      "changePct": -0.67,
       "high52": 485.8,
       "low52": 316.5,
       "offHighPct": -30.2,
